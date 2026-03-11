@@ -1,0 +1,22 @@
+{
+  "portfolio": {
+    "totalValue": 1000000,
+    "currency": "USD"
+  },
+  "positionLimits": {
+    "coreMaxPercent": 0.15,
+    "satelliteMaxPercent": 0.05,
+    "tradeMaxBasisPoints": 50
+  },
+  "riskMetrics": {
+    "maxDailyLoss": 50000,
+    "stopLossPercent": 10,
+    "maxLeverage": 1.5,
+    "maxPositions": 20
+  },
+  "execution": {
+    "mode": "paper",
+    "broker": "interactive-brokers",
+    "defaultOrderType": "MKT"
+  }
+}

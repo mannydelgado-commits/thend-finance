@@ -1,0 +1,7 @@
+{
+  "name": "Energy + Commodities",
+  "description": "Energy, precious metals, rare earths, and commodity plays",
+  "symbols": ["PPTA", "SLV", "AXTI", "FCX", "ERO", "GLTR", "COPX", "LAC", "UAMY", "NB", "GLD", "UUUU", "ABAT", "USAR", "GPH", "UURAF", "ENPH", "MP", "NUAI", "BLOOM", "SMTOY"],
+  "category": "satellite",
+  "createdAt": "2026-03-11T21:53:00Z"
+}

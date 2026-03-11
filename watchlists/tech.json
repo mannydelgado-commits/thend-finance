@@ -1,0 +1,7 @@
+{
+  "name": "Tech",
+  "description": "Technology companies - software, internet, cloud",
+  "symbols": ["GOOGL", "AMZN", "AAPL", "TEAM", "DUOL", "INTC", "META", "MSFT", "NAVN", "NFLX", "OPEN", "PLTR", "SPGI", "CRM", "NOW", "TSLA", "UBER", "WDAY"],
+  "category": "core",
+  "createdAt": "2026-03-11T21:53:00Z"
+}

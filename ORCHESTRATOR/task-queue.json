@@ -1,0 +1,24 @@
+{
+  "version": "0.1",
+  "lastUpdated": "2026-03-11T22:45:00Z",
+  "tasks": [
+    { "id": "t1", "iteration": "v0.1", "description": "Initialize Next.js project", "status": "COMPLETED", "priority": "P0" },
+    { "id": "t2", "iteration": "v0.1", "description": "Create 5 dashboard pages", "status": "COMPLETED", "priority": "P0" },
+    { "id": "t3", "iteration": "v0.1", "description": "Set up scrapers foundation", "status": "COMPLETED", "priority": "P0" },
+    { "id": "t4", "iteration": "v0.2", "description": "Implement Yahoo/Finviz scrapers", "status": "COMPLETED", "priority": "P1" },
+    { "id": "t5", "iteration": "v0.2", "description": "Polygon API client", "status": "COMPLETED", "priority": "P1" },
+    { "id": "t6", "iteration": "v0.2", "description": "Caching layer", "status": "COMPLETED", "priority": "P1" },
+    { "id": "t7", "iteration": "v0.3", "description": "Risk limits config", "status": "COMPLETED", "priority": "P0" },
+    { "id": "t8", "iteration": "v0.3", "description": "IBKR paper trading client", "status": "COMPLETED", "priority": "P0" },
+    { "id": "t9", "iteration": "v0.4", "description": "Extract watchlist from photos", "status": "COMPLETED", "priority": "P0" },
+    { "id": "t10", "iteration": "v0.4", "description": "Configure Polygon API key", "status": "COMPLETED", "priority": "P0" },
+    { "id": "t11", "iteration": "v0.4", "description": "Wire Polygon to dashboard", "status": "COMPLETED", "priority": "P0" },
+    { "id": "t14", "iteration": "v0.5", "description": "Build Research → Risk → Execution loop", "status": "COMPLETED", "priority": "P0" },
+    { "id": "t15", "iteration": "v0.5", "description": "Set up 5-hour checkpoint monitor", "status": "COMPLETED", "priority": "P0" },
+    { "id": "t16", "iteration": "v0.6", "description": "Create comprehensive watchlist dashboard", "status": "COMPLETED", "priority": "P0" },
+    { "id": "t17", "iteration": "v0.6", "description": "Add more data sources (Yahoo/Finviz - rate limited)", "status": "IN_PROGRESS", "priority": "P1" },
+    { "id": "t18", "iteration": "v0.6", "description": "Connect live IBKR execution", "status": "PENDING", "priority": "P1" }
+  ],
+  "completed": ["v0.1", "v0.2", "v0.3", "v0.4", "v0.5", "v0.6"],
+  "activeAgents": ["orchestrator"]
+}

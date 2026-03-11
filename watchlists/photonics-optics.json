@@ -1,0 +1,7 @@
+{
+  "name": "Photonics + Optics",
+  "description": "Optical components and photonics companies",
+  "symbols": ["AXTI", "OPTX", "LITE", "COHR", "PLAB", "LPTH", "GLW", "IQE", "SOI"],
+  "category": "satellite",
+  "createdAt": "2026-03-11T21:53:00Z"
+}

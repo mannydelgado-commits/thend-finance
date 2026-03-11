@@ -1,0 +1,7 @@
+{
+  "name": "Semiconductors + Memory + Glass",
+  "description": "Semiconductors, memory chips, and glass manufacturers",
+  "symbols": ["MU", "SNDK", "SKHYD", "SMSN", "WDC", "KIOXIA", "NANYA", "FUJIBO", "CPSH", "NITTO", "ASML", "AVGO", "ADI", "UMC", "IBIDEN", "SIMO", "TSM", "NIHON", "AEHR", "JCU", "AMAT", "UNIMICRON", "AXTI", "OPTX", "LITE", "COHR", "PLAB", "LPTH", "GLW", "IQE", "SOI"],
+  "category": "core",
+  "createdAt": "2026-03-11T21:53:00Z"
+}

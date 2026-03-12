@@ -86,3 +86,44 @@ Build an autonomous investment fund platform that executes research → risk →
 
 ## Last Updated
 2026-03-11 22:45 HKT
+
+## Automated Backup System
+
+### Setup
+- **Backup Script**: `backup.sh`
+- **Schedule**: 3am Hong Kong Time (7pm UTC) daily
+- **Location**: `memory/backup-YYYY-MM-DD.log`
+
+### Cron Job
+```
+0 19 * * * /Users/openclawbot/.openclaw/workspace/thend-finance/backup.sh
+```
+
+### GitHub Integration (Manual Setup Required)
+
+To enable automatic push to GitHub:
+
+1. **Authenticate with GitHub**:
+   ```bash
+   gh auth login
+   ```
+   - Select GitHub.com
+   - Select HTTPS
+   - Select Login with web browser
+   - Copy the one-time code
+
+2. **Create GitHub Repository**:
+   ```bash
+   gh repo create thend-finance --public --source=. --push
+   ```
+   Or create manually on GitHub.com, then:
+   ```bash
+   git remote add origin https://github.com/YOUR_USERNAME/thend-finance.git
+   git push -u origin main
+   ```
+
+### Current Status
+- ✅ Git initialized
+- ✅ Initial commit made (38 files)
+- ⏳ GitHub remote not configured (waiting for authentication)
+- ✅ Cron job scheduled for 3am HK daily

@@ -13,6 +13,7 @@ const navItems = [
   { href: '/insider', label: 'Insider Activity', icon: '👥' },
   { href: '/valuation', label: 'Valuation', icon: '💰' },
   { href: '/indicators', label: 'Indicators', icon: '📊' },
+  { href: '/stocks', label: 'AI Analysis', icon: '🤖' },
 ]
 
 export default function Layout({ children }: LayoutProps) {
